@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1118" />
+  <title>BMW 540i | Winter Drive</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div class="topbar"><div class="brand">BMW <span>540i</span></div><div class="status">WINTER TEST DRIVE <i></i></div></div>
+    <div class="hud"><div class="speed"><strong id="speed">0</strong><small>KM/H</small></div><div class="gear" id="gear">D</div><div class="hint">W / ↑ ускорение · S / ↓ тормоз · A D / ← → поворот · C камера</div></div>
+    <div class="loading" id="loading"><div class="loader"></div><b>ЗАГРУЗКА BMW 540i</b><span id="load-status">Подготовка зимней трассы</span></div>
+    <div class="error" id="error" hidden></div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
